@@ -1,4 +1,4 @@
-# 📊 Advanced SQL Portfolio — Enterprise Analytics
+# 📊 SQL Portfolio — Enterprise Analytics
 
 > Production-grade SQL for business intelligence, financial reporting, and operations.
 > Demonstrates query optimization, index strategy, and real-world business problem-solving.
@@ -138,13 +138,3 @@ To generate EXPLAIN screenshots for your own data:
 - **SQL Dialect:** MySQL 8.0+ / MariaDB 10.5+ (minor adjustments for PostgreSQL noted inline)
 - **Compatible BI Tools:** Tableau, Looker, Power BI, Metabase, Google Data Studio
 - **Schema Design:** 3NF normalized, production-ready
-
----
-
-## 👋 About
-
-This portfolio demonstrates enterprise-level SQL for analytics engineering and data consulting engagements. Each query solves a real business problem with documented optimization strategies and index design.
-
-**Available for:** Data analytics consulting, SQL optimization audits, BI implementation, data warehouse projects.
-
-📬 Connect on [LinkedIn](https://linkedin.com) | 💼 Hire on [Upwork](https://upwork.com)
